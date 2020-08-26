@@ -1,4 +1,3 @@
-### Setting up Plex Media Server
 
 This guide will show you how to setup faux-tuner as the tuner card for your Plex Media Server.
 
